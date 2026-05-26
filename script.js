@@ -102,8 +102,6 @@ const data = getData();
 data.teams.map(team => {
     teamsSelect.innerHTML += `<option value="${team.id}">${team.name}</option>`;
 
-    console.log(team.tier)
-
     const htmlForTbody = `
     <tr class="bg-neutral-primary border-b border-default">
         <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
