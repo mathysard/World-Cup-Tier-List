@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CDM 2026 Tier List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="text-center mt-4">
+    <h1 class="text-2xl font-semibold mb-8">Coupe du Monde 2026 — Tier List</h1>
+    <button id="addTier" onclick="addTier()" class="bg-blue-600 text-white px-4 py-2 mb-8 font-semibold rounded-full text-center cursor-pointer hover:bg-blue-700 active:bg-blue-800">+ Ajouter un tier</button>
+    <div class="flex mx-auto gap-8 w-1/2 mb-16">
+        <div class="w-full">
+            <p class="text-lg font-semibold mb-2">Équipe</p>
+            <select id="teamsSelect" class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium border-gray-600 text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body rounded-full"></select>
+        </div>
+        <div class="w-full">
+            <p class="text-lg font-semibold mb-2">Tier</p>
+            <select id="tiersSelect" class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium border-gray-600 text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body rounded-full"></select>
+        </div>
+    </div>
+
+    <div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default w-1/2 mx-auto mb-8">
+        <table class="w-full text-sm text-left rtl:text-right text-body">
+            <thead class="text-sm text-body bg-neutral-secondary-soft border-b rounded-base border-default">
+                <tr>
+                    <th scope="col" class="px-6 py-3 font-medium">
+                        Nom
+                    </th>
+                    <th scope="col" class="px-6 py-3 font-medium">
+                        Code
+                    </th>
+                    <th scope="col" class="px-6 py-3 font-medium">
+                        Confédération
+                    </th>
+                    <th scope="col" class="px-6 py-3 font-medium">
+                        Rang FIFA
+                    </th>
+                    <th scope="col" class="px-6 py-3 font-medium">
+                        Tier
+                    </th>
+                </tr>
+            </thead>
+            <tbody id="teamsTbody"></tbody>
+        </table>
+    </div>
+    
+    <script defer src="./script.js"></script>
+</body>
+</html>
